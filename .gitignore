@@ -1,0 +1,22 @@
+# Antigravity helper folder (must never be committed or tracked)
+Antigravity/
+
+# Compiled object files and binaries
+*.o
+*.out
+*.exe
+phase1_core
+Phase_I/phase1_core
+digital_library_system
+Phase_II/digital_library_system
+
+# Temporary exports
+dispatch_report.csv
+dispatch_report.json
+recommendation_report.csv
+recommendation_report.json
+Phase_II/recommendation_report.csv
+Phase_II/recommendation_report.json
+
+# OS artifacts
+.DS_Store
