@@ -1,0 +1,41 @@
+book_id,title,author,genre,year,rating,read_time_minutes
+1,"Introduction to Algorithms","Cormen Leiserson Rivest and Stein","Algorithms",2022,4.4,600
+2,"Algorithm Design","Kleinberg and Tardos","Algorithms",2005,4.3,540
+3,"The Algorithm Design Manual","Steven Skiena","Algorithms",2020,4.3,480
+4,"Algorithms 4th Edition","Sedgewick and Wayne","Algorithms",2011,4.4,450
+5,"Data Structures and Algorithms in C++","Goodrich Tamassia and Mount","Algorithms",2011,4.0,420
+6,"Cracking the Coding Interview","Gayle Laakmann McDowell","Programming",2015,4.4,360
+7,"Grokking Algorithms","Aditya Bhargava","Algorithms",2016,4.3,240
+8,"Artificial Intelligence A Modern Approach","Russell and Norvig","AI",2020,4.4,700
+9,"Pattern Recognition and Machine Learning","Christopher Bishop","Machine Learning",2006,4.2,650
+10,"Hands-On Machine Learning","Aurelien Geron","Machine Learning",2022,4.6,480
+11,"Deep Learning","Goodfellow Bengio and Courville","Machine Learning",2016,4.3,600
+12,"The C Programming Language","Kernighan and Ritchie","Programming",1988,4.4,300
+13,"Database System Concepts","Silberschatz Korth and Sudarshan","Databases",2019,4.0,540
+14,"Computer Networks","Andrew Tanenbaum","Networks",2010,4.1,500
+15,"Operating System Concepts","Silberschatz Galvin and Gagne","Operating Systems",2018,4.1,560
+16,"Discrete Mathematics and Its Applications","Kenneth Rosen","Mathematics",2018,4.0,520
+17,"Graph Theory with Applications","Bondy and Murty","Mathematics",1976,3.9,400
+18,"Introduction to the Theory of Computation","Michael Sipser","Theory",2012,4.3,480
+19,"Computer Organization and Design","Patterson and Hennessy","Architecture",2020,4.1,450
+20,"Clean Code","Robert Martin","Software Engineering",2008,4.4,330
+21,"The Pragmatic Programmer","Hunt and Thomas","Software Engineering",2019,4.3,300
+22,"Design Patterns","Gamma Helm Johnson and Vlissides","Software Engineering",1994,4.2,420
+23,"Compilers Principles and Techniques","Aho Lam Sethi and Ullman","Compilers",2006,4.1,600
+24,"Programming Pearls","Jon Bentley","Algorithms",1999,4.3,270
+25,"Concrete Mathematics","Graham Knuth and Patashnik","Mathematics",1994,4.5,480
+26,"Python Crash Course","Eric Matthes","Programming",2023,4.3,360
+27,"Fluent Python","Luciano Ramalho","Programming",2022,4.5,540
+28,"Effective C++","Scott Meyers","Programming",2005,4.4,300
+29,"Structure and Interpretation of Computer Programs","Abelson and Sussman","Programming",1996,4.4,520
+30,"Computer Systems A Programmers Perspective","Bryant and OHallaron","Systems",2015,4.5,560
+31,"Structure and Interpretation of Computer Programs","Abelson and Sussman","Computer Science",1996,4.6,720
+32,"Operating System Concepts","Silberschatz Galvin and Gagne","Systems",2018,4.1,500
+33,"Computer Networks","Tanenbaum and Wetherall","Networking",2021,4.3,580
+34,"Database System Concepts","Silberschatz Korth and Sudarshan","Databases",2019,4.2,520
+35,"Designing Data-Intensive Applications","Martin Kleppmann","Distributed Systems",2017,4.8,600
+36,"Deep Learning","Goodfellow Bengio and Courville","AI",2016,4.5,680
+37,"Clean Code","Robert C Martin","Software Engineering",2008,4.1,380
+38,"Compilers Principles Techniques and Tools","Aho Lam Sethi and Ullman","Compilers",2006,4.4,750
+39,"Reinforcement Learning An Introduction","Sutton and Barto","Machine Learning",2018,4.6,620
+40,"Discrete Mathematics and Its Applications","Kenneth Rosen","Mathematics",2019,4.3,560

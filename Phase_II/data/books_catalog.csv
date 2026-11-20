@@ -1,0 +1,41 @@
+id,title,rating,minutes,author,genre,year,description
+1,Introduction to Algorithms,4.4,600,Cormen Leiserson Rivest and Stein,Algorithms,2022,Standard university textbook covering sorting graphs dynamic programming and complexity analysis
+2,Algorithm Design,4.3,540,Kleinberg and Tardos,Algorithms,2005,Teaches design paradigms like greedy divide and conquer and dynamic programming through case studies
+3,The Algorithm Design Manual,4.3,480,Steven Skiena,Algorithms,2020,Practical guide to choosing algorithms with a catalog of real world problems
+4,Algorithms 4th Edition,4.4,450,Sedgewick and Wayne,Algorithms,2011,Covers sorting searching graphs and string algorithms with Java implementations
+5,Data Structures and Algorithms in C++,4.0,420,Goodrich Tamassia and Mount,Algorithms,2011,Implements core data structures and algorithms in C plus plus
+6,Cracking the Coding Interview,4.4,360,Gayle Laakmann McDowell,Programming,2015,Interview preparation with data structure and algorithm problems and solutions
+7,Grokking Algorithms,4.3,240,Aditya Bhargava,Algorithms,2016,Illustrated beginner friendly introduction to binary search and Dijkstra
+8,Artificial Intelligence A Modern Approach,4.4,700,Russell and Norvig,AI,2020,Comprehensive introduction to artificial intelligence covering search logic and learning
+9,Pattern Recognition and Machine Learning,4.2,650,Christopher Bishop,Machine Learning,2006,Mathematical treatment of pattern recognition and probabilistic machine learning
+10,Hands-On Machine Learning,4.6,480,Aurelien Geron,Machine Learning,2022,Practical machine learning with Scikit-Learn Keras and TensorFlow
+11,Deep Learning,4.3,600,Goodfellow Bengio and Courville,Machine Learning,2016,Foundational text on neural networks and deep learning methods
+12,The C Programming Language,4.4,300,Kernighan and Ritchie,Programming,1988,Classic reference for the C language by its creators
+13,Database System Concepts,4.0,540,Silberschatz Korth and Sudarshan,Databases,2019,Covers relational databases SQL indexing and transaction processing
+14,Computer Networks,4.1,500,Andrew Tanenbaum,Networks,2010,Explains network layers protocols and internet architecture
+15,Operating System Concepts,4.1,560,Silberschatz Galvin and Gagne,Operating Systems,2018,Covers processes scheduling memory management and file systems
+16,Discrete Mathematics and Its Applications,4.0,520,Kenneth Rosen,Mathematics,2018,Covers logic sets graphs counting and number theory for computer science
+17,Graph Theory with Applications,3.9,400,Bondy and Murty,Mathematics,1976,Classic text on graph theory including trees matchings and connectivity
+18,Introduction to the Theory of Computation,4.3,480,Michael Sipser,Theory,2012,Covers automata computability and complexity classes such as P and NP
+19,Computer Organization and Design,4.1,450,Patterson and Hennessy,Architecture,2020,Explains how hardware and software interact in computer processors
+20,Clean Code,4.4,330,Robert Martin,Software Engineering,2008,Principles for writing readable and maintainable code
+21,The Pragmatic Programmer,4.3,300,Hunt and Thomas,Software Engineering,2019,Practical advice for becoming an effective software developer
+22,Design Patterns,4.2,420,Gamma Helm Johnson and Vlissides,Software Engineering,1994,Catalog of reusable object oriented design patterns
+23,Compilers Principles and Techniques,4.1,600,Aho Lam Sethi and Ullman,Compilers,2006,Covers lexical analysis parsing and code generation in compilers
+24,Programming Pearls,4.3,270,Jon Bentley,Algorithms,1999,Short essays on algorithm design and program efficiency
+25,Concrete Mathematics,4.5,480,Graham Knuth and Patashnik,Mathematics,1994,Mathematical foundations for analyzing algorithms including recurrences and sums
+26,Python Crash Course,4.3,360,Eric Matthes,Programming,2023,Hands on introduction to Python programming with projects
+27,Fluent Python,4.5,540,Luciano Ramalho,Programming,2022,In depth guide to writing idiomatic Python code
+28,Effective C++,4.4,300,Scott Meyers,Programming,2005,Specific guidelines for writing better C plus plus programs
+29,Structure and Interpretation of Computer Programs,4.4,520,Abelson and Sussman,Programming,1996,Classic introduction to programming and computation using Scheme
+30,Computer Systems A Programmers Perspective,4.5,560,Bryant and OHallaron,Systems,2015,Explains how programs run on hardware from a programmer view
+31,Structure and Interpretation of Computer Programs,4.6,720,Abelson and Sussman,Computer Science,1996,Classic textbook teaching foundational programming concepts with Scheme
+32,Operating System Concepts,4.1,500,Silberschatz Galvin and Gagne,Systems,2018,Standard operating systems textbook covering processes memory and storage
+33,Computer Networks,4.3,580,Tanenbaum and Wetherall,Networking,2021,Comprehensive networking principles covering OSI layers routing and protocols
+34,Database System Concepts,4.2,520,Silberschatz Korth and Sudarshan,Databases,2019,Relational model SQL indexing transaction management and query processing
+35,Designing Data-Intensive Applications,4.8,600,Martin Kleppmann,Distributed Systems,2017,Deep dive into reliability scalability and maintainability of data systems
+36,Deep Learning,4.5,680,Goodfellow Bengio and Courville,AI,2016,Comprehensive textbook covering neural networks optimization and generative models
+37,Clean Code,4.1,380,Robert C Martin,Software Engineering,2008,Handbook of agile software craftsmanship with best practices for readable code
+38,Compilers Principles Techniques and Tools,4.4,750,Aho Lam Sethi and Ullman,Compilers,2006,The classic Dragon Book on lexical analysis parsing and code generation
+39,Reinforcement Learning An Introduction,4.6,620,Sutton and Barto,Machine Learning,2018,Foundational introduction to Markov decision processes and Q-learning
+40,Discrete Mathematics and Its Applications,4.3,560,Kenneth Rosen,Mathematics,2019,Foundational discrete mathematics textbook covering graphs combinatorics and logic

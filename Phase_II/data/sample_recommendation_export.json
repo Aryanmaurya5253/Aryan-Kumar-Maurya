@@ -1,0 +1,368 @@
+{
+  "project": "Project 17 Digital Library Search and Recommendation Engine",
+  "student": "Devansh Bindal",
+  "sap_id": "590026005",
+  "total_books": 40,
+  "books": [
+    {
+      "id": 1,
+      "title": "Introduction to Algorithms",
+      "author": "Cormen Leiserson Rivest and Stein",
+      "genre": "Algorithms",
+      "year": 2022,
+      "rating": 4.4,
+      "read_time_minutes": 600
+    },
+    {
+      "id": 2,
+      "title": "Algorithm Design",
+      "author": "Kleinberg and Tardos",
+      "genre": "Algorithms",
+      "year": 2005,
+      "rating": 4.3,
+      "read_time_minutes": 540
+    },
+    {
+      "id": 3,
+      "title": "The Algorithm Design Manual",
+      "author": "Steven Skiena",
+      "genre": "Algorithms",
+      "year": 2020,
+      "rating": 4.3,
+      "read_time_minutes": 480
+    },
+    {
+      "id": 4,
+      "title": "Algorithms 4th Edition",
+      "author": "Sedgewick and Wayne",
+      "genre": "Algorithms",
+      "year": 2011,
+      "rating": 4.4,
+      "read_time_minutes": 450
+    },
+    {
+      "id": 5,
+      "title": "Data Structures and Algorithms in C++",
+      "author": "Goodrich Tamassia and Mount",
+      "genre": "Algorithms",
+      "year": 2011,
+      "rating": 4.0,
+      "read_time_minutes": 420
+    },
+    {
+      "id": 6,
+      "title": "Cracking the Coding Interview",
+      "author": "Gayle Laakmann McDowell",
+      "genre": "Programming",
+      "year": 2015,
+      "rating": 4.4,
+      "read_time_minutes": 360
+    },
+    {
+      "id": 7,
+      "title": "Grokking Algorithms",
+      "author": "Aditya Bhargava",
+      "genre": "Algorithms",
+      "year": 2016,
+      "rating": 4.3,
+      "read_time_minutes": 240
+    },
+    {
+      "id": 8,
+      "title": "Artificial Intelligence A Modern Approach",
+      "author": "Russell and Norvig",
+      "genre": "AI",
+      "year": 2020,
+      "rating": 4.4,
+      "read_time_minutes": 700
+    },
+    {
+      "id": 9,
+      "title": "Pattern Recognition and Machine Learning",
+      "author": "Christopher Bishop",
+      "genre": "Machine Learning",
+      "year": 2006,
+      "rating": 4.2,
+      "read_time_minutes": 650
+    },
+    {
+      "id": 10,
+      "title": "Hands-On Machine Learning",
+      "author": "Aurelien Geron",
+      "genre": "Machine Learning",
+      "year": 2022,
+      "rating": 4.6,
+      "read_time_minutes": 480
+    },
+    {
+      "id": 11,
+      "title": "Deep Learning",
+      "author": "Goodfellow Bengio and Courville",
+      "genre": "Machine Learning",
+      "year": 2016,
+      "rating": 4.3,
+      "read_time_minutes": 600
+    },
+    {
+      "id": 12,
+      "title": "The C Programming Language",
+      "author": "Kernighan and Ritchie",
+      "genre": "Programming",
+      "year": 1988,
+      "rating": 4.4,
+      "read_time_minutes": 300
+    },
+    {
+      "id": 13,
+      "title": "Database System Concepts",
+      "author": "Silberschatz Korth and Sudarshan",
+      "genre": "Databases",
+      "year": 2019,
+      "rating": 4.0,
+      "read_time_minutes": 540
+    },
+    {
+      "id": 14,
+      "title": "Computer Networks",
+      "author": "Andrew Tanenbaum",
+      "genre": "Networks",
+      "year": 2010,
+      "rating": 4.1,
+      "read_time_minutes": 500
+    },
+    {
+      "id": 15,
+      "title": "Operating System Concepts",
+      "author": "Silberschatz Galvin and Gagne",
+      "genre": "Operating Systems",
+      "year": 2018,
+      "rating": 4.1,
+      "read_time_minutes": 560
+    },
+    {
+      "id": 16,
+      "title": "Discrete Mathematics and Its Applications",
+      "author": "Kenneth Rosen",
+      "genre": "Mathematics",
+      "year": 2018,
+      "rating": 4.0,
+      "read_time_minutes": 520
+    },
+    {
+      "id": 17,
+      "title": "Graph Theory with Applications",
+      "author": "Bondy and Murty",
+      "genre": "Mathematics",
+      "year": 1976,
+      "rating": 3.9,
+      "read_time_minutes": 400
+    },
+    {
+      "id": 18,
+      "title": "Introduction to the Theory of Computation",
+      "author": "Michael Sipser",
+      "genre": "Theory",
+      "year": 2012,
+      "rating": 4.3,
+      "read_time_minutes": 480
+    },
+    {
+      "id": 19,
+      "title": "Computer Organization and Design",
+      "author": "Patterson and Hennessy",
+      "genre": "Architecture",
+      "year": 2020,
+      "rating": 4.1,
+      "read_time_minutes": 450
+    },
+    {
+      "id": 20,
+      "title": "Clean Code",
+      "author": "Robert Martin",
+      "genre": "Software Engineering",
+      "year": 2008,
+      "rating": 4.4,
+      "read_time_minutes": 330
+    },
+    {
+      "id": 21,
+      "title": "The Pragmatic Programmer",
+      "author": "Hunt and Thomas",
+      "genre": "Software Engineering",
+      "year": 2019,
+      "rating": 4.3,
+      "read_time_minutes": 300
+    },
+    {
+      "id": 22,
+      "title": "Design Patterns",
+      "author": "Gamma Helm Johnson and Vlissides",
+      "genre": "Software Engineering",
+      "year": 1994,
+      "rating": 4.2,
+      "read_time_minutes": 420
+    },
+    {
+      "id": 23,
+      "title": "Compilers Principles and Techniques",
+      "author": "Aho Lam Sethi and Ullman",
+      "genre": "Compilers",
+      "year": 2006,
+      "rating": 4.1,
+      "read_time_minutes": 600
+    },
+    {
+      "id": 24,
+      "title": "Programming Pearls",
+      "author": "Jon Bentley",
+      "genre": "Algorithms",
+      "year": 1999,
+      "rating": 4.3,
+      "read_time_minutes": 270
+    },
+    {
+      "id": 25,
+      "title": "Concrete Mathematics",
+      "author": "Graham Knuth and Patashnik",
+      "genre": "Mathematics",
+      "year": 1994,
+      "rating": 4.5,
+      "read_time_minutes": 480
+    },
+    {
+      "id": 26,
+      "title": "Python Crash Course",
+      "author": "Eric Matthes",
+      "genre": "Programming",
+      "year": 2023,
+      "rating": 4.3,
+      "read_time_minutes": 360
+    },
+    {
+      "id": 27,
+      "title": "Fluent Python",
+      "author": "Luciano Ramalho",
+      "genre": "Programming",
+      "year": 2022,
+      "rating": 4.5,
+      "read_time_minutes": 540
+    },
+    {
+      "id": 28,
+      "title": "Effective C++",
+      "author": "Scott Meyers",
+      "genre": "Programming",
+      "year": 2005,
+      "rating": 4.4,
+      "read_time_minutes": 300
+    },
+    {
+      "id": 29,
+      "title": "Structure and Interpretation of Computer Programs",
+      "author": "Abelson and Sussman",
+      "genre": "Programming",
+      "year": 1996,
+      "rating": 4.4,
+      "read_time_minutes": 520
+    },
+    {
+      "id": 30,
+      "title": "Computer Systems A Programmers Perspective",
+      "author": "Bryant and OHallaron",
+      "genre": "Systems",
+      "year": 2015,
+      "rating": 4.5,
+      "read_time_minutes": 560
+    },
+    {
+      "id": 31,
+      "title": "Structure and Interpretation of Computer Programs",
+      "author": "Abelson and Sussman",
+      "genre": "Computer Science",
+      "year": 1996,
+      "rating": 4.6,
+      "read_time_minutes": 720
+    },
+    {
+      "id": 32,
+      "title": "Operating System Concepts",
+      "author": "Silberschatz Galvin and Gagne",
+      "genre": "Systems",
+      "year": 2018,
+      "rating": 4.1,
+      "read_time_minutes": 500
+    },
+    {
+      "id": 33,
+      "title": "Computer Networks",
+      "author": "Tanenbaum and Wetherall",
+      "genre": "Networking",
+      "year": 2021,
+      "rating": 4.3,
+      "read_time_minutes": 580
+    },
+    {
+      "id": 34,
+      "title": "Database System Concepts",
+      "author": "Silberschatz Korth and Sudarshan",
+      "genre": "Databases",
+      "year": 2019,
+      "rating": 4.2,
+      "read_time_minutes": 520
+    },
+    {
+      "id": 35,
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "genre": "Distributed Systems",
+      "year": 2017,
+      "rating": 4.8,
+      "read_time_minutes": 600
+    },
+    {
+      "id": 36,
+      "title": "Deep Learning",
+      "author": "Goodfellow Bengio and Courville",
+      "genre": "AI",
+      "year": 2016,
+      "rating": 4.5,
+      "read_time_minutes": 680
+    },
+    {
+      "id": 37,
+      "title": "Clean Code",
+      "author": "Robert C Martin",
+      "genre": "Software Engineering",
+      "year": 2008,
+      "rating": 4.1,
+      "read_time_minutes": 380
+    },
+    {
+      "id": 38,
+      "title": "Compilers Principles Techniques and Tools",
+      "author": "Aho Lam Sethi and Ullman",
+      "genre": "Compilers",
+      "year": 2006,
+      "rating": 4.4,
+      "read_time_minutes": 750
+    },
+    {
+      "id": 39,
+      "title": "Reinforcement Learning An Introduction",
+      "author": "Sutton and Barto",
+      "genre": "Machine Learning",
+      "year": 2018,
+      "rating": 4.6,
+      "read_time_minutes": 620
+    },
+    {
+      "id": 40,
+      "title": "Discrete Mathematics and Its Applications",
+      "author": "Kenneth Rosen",
+      "genre": "Mathematics",
+      "year": 2019,
+      "rating": 4.3,
+      "read_time_minutes": 560
+    }
+  ]
+}
