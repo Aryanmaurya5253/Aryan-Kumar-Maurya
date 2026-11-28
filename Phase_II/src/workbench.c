@@ -2,8 +2,8 @@
  * workbench.c — Complete DAA Syllabus Workbench Implementation
  * Digital Library Search and Recommendation Engine
  *
- * Student : Devansh Bindal
- * SAP ID  : 590026005
+ * Student : Aryan Kumar Maurya
+ * SAP ID  : 590022160
  * Course  : CSEG3053 — Design and Analysis of Algorithms
  * Language: Pure C (C17 Standard)
  */
@@ -1337,7 +1337,7 @@ void workbench_menu(void) {
     do {
         _wb_separator();
         printf("  DAA Algorithm Workbench — Digital Library System\n");
-        printf("  Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053\n");
+        printf("  Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053\n");
         _wb_separator();
         printf("  Divide & Conquer\n");
         printf("   1. Max Subarray (D&C)\n");

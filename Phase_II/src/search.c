@@ -1,6 +1,6 @@
 /*
  * search.c — String Matching Engines (Naive, KMP, Rabin-Karp, Finite-Automaton)
- * Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053 DAA
+ * Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053 DAA
  */
 
 #include "search.h"

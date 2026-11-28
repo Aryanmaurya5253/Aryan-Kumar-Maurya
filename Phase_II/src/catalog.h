@@ -1,6 +1,6 @@
 /*
  * catalog.h — Library Book Data Structures, CSV Loader, Sorting & Searching
- * Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053 DAA
+ * Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053 DAA
  */
 
 #ifndef CATALOG_H

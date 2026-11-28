@@ -2,7 +2,7 @@
 # ==============================================================================
 # Demonstration Script: Digital Library Search & Recommendation Engine
 # Course: CSEG3053 - Design and Analysis of Algorithms | UPES Dehradun
-# Student: Devansh Bindal | SAP ID: 590026005 | Language: Pure C (C17)
+# Student: Aryan Kumar Maurya | SAP ID: 590022160 | Language: Pure C (C17)
 # ==============================================================================
 
 set -e

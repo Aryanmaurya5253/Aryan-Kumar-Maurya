@@ -1,6 +1,6 @@
 /*
  * catalog.c — Library Book Data Structures, CSV Loader, Sorting & Searching
- * Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053 DAA
+ * Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053 DAA
  */
 
 #include "catalog.h"
@@ -8,6 +8,35 @@
 #include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
+
+/* Portable replacement for my_strsep() for Windows/MinGW */
+static char *my_strsep(char **stringp, const char *delim){
+    char *start;
+    char *p;
+
+    if (stringp == NULL || *stringp == NULL)
+        return NULL;
+
+    start = *stringp;
+
+    for (p = start; *p != '\0'; p++)
+    {
+        const char *d;
+
+        for (d = delim; *d != '\0'; d++)
+        {
+            if (*p == *d)
+            {
+                *p = '\0';
+                *stringp = p + 1;
+                return start;
+            }
+        }
+    }
+
+    *stringp = NULL;
+    return start;
+}
 
 int str_compare_ci(const char *s1, const char *s2) {
     while (*s1 && *s2) {
@@ -54,40 +83,40 @@ int catalog_load_csv(BookCatalog *cat, const char *filename) {
         memset(&b, 0, sizeof(Book));
 
         /* 1. id */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         b.id = atoi(token);
 
         /* 2. title */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         trim(token);
         strncpy(b.title, token, TITLE_MAX_LEN - 1);
 
         /* 3. rating */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         b.rating = atof(token);
 
         /* 4. minutes */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         b.read_time_minutes = atoi(token);
 
         /* 5. author */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         trim(token);
         strncpy(b.author, token, AUTHOR_MAX_LEN - 1);
 
         /* 6. genre */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         trim(token);
         strncpy(b.genre, token, GENRE_MAX_LEN - 1);
 
         /* 7. year */
-        token = strsep(&rest, ",");
+        token = my_strsep(&rest, ",");
         if (!token) continue;
         b.year = atoi(token);
 

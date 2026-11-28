@@ -1,6 +1,6 @@
 /*
  * recommend.c — Reading Plan Optimizer & Book Recommendation Engine
- * Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053 DAA
+ * Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053 DAA
  */
 
 #include "recommend.h"

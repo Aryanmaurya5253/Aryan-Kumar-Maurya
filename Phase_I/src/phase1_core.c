@@ -4,8 +4,8 @@
  * Phase I Baseline Prototype — Core Information Retrieval & Routing
  *
  * Course  : CSEG3053 - Design and Analysis of Algorithms
- * Student : Devansh Bindal
- * SAP ID  : 590026005
+ * Student : Aryan Kumar Maurya
+ * SAP ID  : 590022160
  * Language: Pure C (C17 Standard)
  * ==============================================================================
  *
@@ -296,7 +296,7 @@ int main(void) {
     printf("==================================================================\n");
     printf("  PROJECT 17: DIGITAL LIBRARY SEARCH AND RECOMMENDATION ENGINE    \n");
     printf("  Phase I Baseline Prototype — Design & Analysis of Algorithms   \n");
-    printf("  Student : Devansh Bindal | SAP ID: 590026005 | Language: C17   \n");
+    printf("  Student : Aryan Kumar Maurya | SAP ID: 590022160 | Language: C17   \n");
     printf("==================================================================\n\n");
 
     /* 1. Graph Transit Demo */

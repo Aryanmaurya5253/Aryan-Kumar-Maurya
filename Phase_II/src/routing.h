@@ -1,6 +1,6 @@
 /*
  * routing.h — Campus Library Network & Transit Engine (Dijkstra vs Bellman-Ford)
- * Student: Devansh Bindal | SAP ID: 590026005 | CSEG3053 DAA
+ * Student: Aryan Kumar Maurya | SAP ID: 590022160 | CSEG3053 DAA
  */
 
 #ifndef ROUTING_H

@@ -1,6 +1,6 @@
 # Makefile for Phase I Prototype
-# Student : Devansh Bindal
-# SAP ID  : 590026005
+# Student : Aryan Kumar Maurya
+# SAP ID  : 590022160
 # Course  : CSEG3053 - DAA
 
 CC = gcc

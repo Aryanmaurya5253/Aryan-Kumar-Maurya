@@ -2,8 +2,8 @@
  * main.c — Digital Library Search and Recommendation Engine Console
  *
  * Course  : CSEG3053 - Design and Analysis of Algorithms
- * Student : Devansh Bindal
- * SAP ID  : 590026005
+ * Student : Aryan Kumar Maurya
+ * SAP ID  : 590022160
  * Language: Pure C (C17 Standard)
  */
 
@@ -110,7 +110,7 @@ int main(int argc, char *argv[]) {
     while (1) {
         printf("\n==================================================================\n");
         printf("  DIGITAL LIBRARY SEARCH AND RECOMMENDATION ENGINE (CSEG3053 DAA) \n");
-        printf("  Student: Devansh Bindal | SAP ID: 590026005 | Language: C17     \n");
+        printf("  Student: Aryan Kumar Maurya | SAP ID: 590022160 | Language: C17     \n");
         printf("==================================================================\n");
         printf("  1. Keyword & Abstract Search (Naive vs KMP vs RK vs FA)\n");
         printf("  2. Exact Book Title Lookup   (Iterative vs Recursive Binary Search)\n");
@@ -522,7 +522,7 @@ static void export_recommendations_json(const char *filename) {
         return;
     }
     fprintf(fp, "{\n  \"project\": \"Project 17 Digital Library Search and Recommendation Engine\",\n");
-    fprintf(fp, "  \"student\": \"Devansh Bindal\",\n  \"sap_id\": \"590026005\",\n");
+    fprintf(fp, "  \"student\": \"Aryan Kumar Maurya\",\n  \"sap_id\": \"590022160\",\n");
     fprintf(fp, "  \"total_books\": %d,\n  \"books\": [\n", g_catalog.count);
     for (int i = 0; i < g_catalog.count; i++) {
         const Book *b = &g_catalog.books[i];
@@ -549,7 +549,7 @@ static int run_verification_loop(int loops, int verbose) {
     if (verbose) {
         printf("\n==================================================================\n");
         printf("  RUNNING 10-LOOP AUTOMATED VERIFICATION SUITE (C Language)       \n");
-        printf("  Student: Devansh Bindal | SAP ID: 590026005                     \n");
+        printf("  Student: Aryan Kumar Maurya | SAP ID: 590022160                     \n");
         printf("==================================================================\n");
     }
 
